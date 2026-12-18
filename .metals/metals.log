@@ -14,3 +14,9 @@ Dec 18, 2026 11:06:09 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancella
 WARNING: Unmatched cancel notification for request id 8
 2026.12.18 23:06:08 INFO  no build target found for D:\java DSA\src\array\Linearsearch.java. Using fallback presentation compiler.
 2026.12.18 23:06:10 INFO  no build target found for D:\java DSA\src\array\Linearsearch.java. Using fallback presentation compiler.
+2026.12.18 23:06:11 INFO  no build target found for D:\java DSA\src\array\Linearsearch.java. Using fallback presentation compiler.
+2026.12.18 23:06:11 INFO  no build target found for D:\java DSA\src\array\Linearsearch.java. Using fallback presentation compiler.
+2026.12.18 23:06:12 INFO  no build target found for D:\java DSA\src\array\Linearsearch.java. Using fallback presentation compiler.
+Dec 18, 2026 11:06:55 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.18 23:07:41 INFO  no build target found for D:\java DSA\src\array\Linearsearch.java. Using fallback presentation compiler.
