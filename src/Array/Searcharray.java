@@ -5,7 +5,7 @@ public class Searcharray {
         int[] arr = {1,2,4,6,7,8,45};
          int x = 7;
         int n = arr.length;
-        for (int i = 0; i < arr.length; i++) {
+        for (int i = 0; i < n; i++) {
             if(arr[i] == x) {
                 System.out.println("found"+ i);
             }

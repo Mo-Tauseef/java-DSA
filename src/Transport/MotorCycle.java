@@ -1,7 +1,5 @@
 package Transport;
 
-import java.util.SplittableRandom;
-
 public class MotorCycle extends vehicle{
     public String handlebarStyle;
     public String suspensiontypes;

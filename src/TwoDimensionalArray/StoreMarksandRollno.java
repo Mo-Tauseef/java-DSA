@@ -4,18 +4,19 @@ import java.util.Scanner;
 
 public class StoreMarksandRollno {
     static void main() {
-        Scanner sc = new Scanner(System.in);
-        int[][] arr = new int[4][2];
-        for (int i = 0; i < 4; i++) {
-            for (int j = 0; j < 2; j++) {
-                arr[i][j] = sc.nextInt();
+        try (Scanner sc = new Scanner(System.in)) {
+            int[][] arr = new int[4][2];
+            for (int i = 0; i < 4; i++) {
+                for (int j = 0; j < 2; j++) {
+                    arr[i][j] = sc.nextInt();
+                }
             }
-        }
-        for (int i = 0; i < 4; i++) {
-            for (int j = 0; j < 2; j++) {
-                System.out.print(arr[i][j]+ " ");
+            for (int i = 0; i < 4; i++) {
+                for (int j = 0; j < 2; j++) {
+                    System.out.print(arr[i][j]+ " ");
+                }
+                System.out.println();
             }
-            System.out.println();
         }
     }
 }
