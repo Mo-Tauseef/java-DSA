@@ -1,4 +1,4 @@
-package Array;
+package array;
 
 public class PositiveandNegativeandZero {
     static void main() {

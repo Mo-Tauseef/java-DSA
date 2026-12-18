@@ -1,4 +1,4 @@
-package Array;
+package array;
 
 public class GreatestElement {
     static void main() {

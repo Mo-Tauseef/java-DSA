@@ -1,3 +1,4 @@
+package array;
 public class Secondmaximumvalue {
     public static void main(String[] args) {
         int[] arr = {105,2500,30,55,45,65,47,87,5000,98,89,};

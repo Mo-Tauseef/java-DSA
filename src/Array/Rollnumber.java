@@ -1,3 +1,4 @@
+package array;
 public class Rollnumber {
     public static void main(String[] args) {
         int[] arr = {36,67,34,65,32,23,78,70,24};

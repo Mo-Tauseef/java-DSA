@@ -1,3 +1,4 @@
+package array;
 public class Secondminvalue {
     public static void main(String[] args) {
         int[] arr = {10,5,1,8,2,3,0};
